@@ -1,4 +1,5 @@
-# Theme
+# Adding/Editing Variables
+Variables are used to change aspects of the theme such as color, font, etc. Please follow the instructions for adding and editing variables in `src\theme.js`.
 
 NOTE: content in square brackets are to be substituted for actual values
 
@@ -24,7 +25,7 @@ NOTE: content in square brackets are to be substituted for actual values
 	```
 
 
-## For Fonts Only:
+# For Fonts Only:
 
 1. To add a font, you need first a font URL. Font URLs can be found on [Google Fonts]("fonts.google.com") and adding a style, as shown below. Please make sure to check the licence for a font before using it.
 
