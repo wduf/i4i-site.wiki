@@ -1,7 +1,8 @@
 # Adding/Editing Variables
-Variables are used to change aspects of the theme such as color, font, etc. Please follow the instructions for adding and editing variables in `src\theme.js`.
 
-NOTE: content in square brackets are to be substituted for actual values
+*NOTE: All content in square brackets are to be substituted for actual values*
+
+Variables are used to change aspects of the theme such as color, font, etc. Please follow the instructions for adding and editing variables in `src\theme.js`.
 
 1. To add variables, use this format in `src\theme.js`:
 	

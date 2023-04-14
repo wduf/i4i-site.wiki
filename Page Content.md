@@ -1,12 +1,14 @@
 # Adding/Editing Text Blocks
 
-The majority of the content on Immigration4Iran is contained in text blocks, which are easily editable.
+*NOTE: All content in square brackets are to be substituted for actual values*
 
-1. To add or edit a text block, the first step is to open `+page.svelte` and the respective `Text.js` file on the page you want to edit. For example, to edit the Social Services page, you must open `src\routes\social\+page.svelte` and `src\routes\social\socialText.js`.
+The majority of the content on Immigration4Iran is contained in Text Blocks, which are easily editable.
 
-2. Next you can [create a text block](#creating-a-new-text-block) or [edit an existing text block](#editing-an-existing-text-block).
+1. To add or edit a Text Block, the first step is to open `+page.svelte` and the respective `Text.js` file on the page you want to edit. For example, to edit the Social Services page, you must open `src\routes\social\+page.svelte` and `src\routes\social\socialText.js`.
 
-## Creating a new text block
+2. Next you can [create a Text Block](#creating-a-new-text-block) or [edit an existing Text Block](#editing-an-existing-text-block).
+
+## Creating a new Text Block
 
 3. **Create a copy of the TextBlock template in `+page.svelte`**
 
@@ -36,13 +38,13 @@ The majority of the content on Immigration4Iran is contained in text blocks, whi
     body.setText(english, "Body");
     ```
 
-    Then add your text to respective sections. Note: you need a seperate component for each HTML tag used. Meaning if you want to add a link in the body of the text block, you must have a `body1` and `body2` component, as well as a `link` component.
+    Then add your text to respective sections. Note: you need a seperate component for each HTML tag used. Meaning if you want to add a link in the body of the Text Block, you must have a `body1` and `body2` component, as well as a `link` component.
     
     For adding translations, see [Adding Translations](#adding-translations).
 
 5. **Link to text in respective tags**
 
-    Finally, to add the text to your text block, add a reference to each JavaScript component.
+    Finally, to add the text to your Text Block, add a reference to each JavaScript component.
 
     ```javascript
     component.[component name].getText()
@@ -50,19 +52,19 @@ The majority of the content on Immigration4Iran is contained in text blocks, whi
 
     See [Links](#mylink-links) for more information about how to create a link.
 
-## Editing an existing text block
+## Editing an existing Text Block
 
-3. To edit an existing text block, all you need to do is edit the respective JavaScript component in `Text.js`. For example to edit the body of Handbook Germany on the Social Services page, edit `handbook_body`.
+3. To edit an existing Text Block, all you need to do is edit the respective JavaScript component in `Text.js`. For example to edit the body of Handbook Germany on the Social Services page, edit `handbook_body`.
     
     For adding translations, see [Adding Translations](#adding-translations).
 
 # Formatting Text Blocks
 
-The styling of text blocks can be found in `src\routes\textBlock.svelte`. Generally, to change the content of a text block, this file does not need to be edited.
+The styling of Text Blocks can be found in `src\routes\textBlock.svelte`. Generally, to change the content of a Text Block, this file does not need to be edited.
 
 # Adding Translations
 
-The JavaScript components used for text blocks can be easily translated to other languages by editing the dictionary components. To add a translation, simply use the following code in `Text.js`:
+The JavaScript components used for Text Blocks can be easily translated to other languages by editing the dictionary components. To add a translation, simply use the following code in `Text.js` (example is shown for German):
 
 ```javascript
 body.setText(german, "German translation of text");
@@ -72,12 +74,62 @@ Currently, there is support for English, German, and Persian (with text defaulti
 
 # Use of HTML Tags
 
-## `<TextBlock>` Text Block
+## Text Block (`<TextBlock>`)
 
-## `<div>` Division
+Text Blocks are used to display text on pages, with various slots for each section of a Text Block. These slots are used to automatically and consistently format Text Blocks. A list of slots can be seen below:
 
-## `<MyLink>` Links
+### Icon (`slot="icon"`)
 
-## `<p>` Paragraph
+Icons can be added with Iconify, and will appear next to the title. First insert the following HTML code in the Text Block:
 
-## `<ul>` Unordered List
+```html
+<Icon slot="icon" icon="[icon name]" /> 
+```
+
+Then, make sure you have imported Iconify in the `<script>` section of the page: 
+
+```javascript
+import Icon from '@iconify/svelte';
+```
+
+### Title (`slot="title"`)
+
+All Text Blocks must contain a title. Note that a title can be a clickable link by using the `<MyLink>` tag.
+
+Example Title:
+
+```html
+<p slot="title"> {component.[component name].getText()} </p>
+```
+
+### Languages (`slot="languages"`)
+
+For links to websites, it may be helpful to list which languages the website supports. This is easily done with a `languages` slot.
+
+Add the following to a Text Block:
+
+```html
+<p slot="languages"> {component.available_langs.getText()} {component.[lang component].getText()} </p>
+```
+
+And add the supported languages to `Text.js`. It might be helpful to save a language as a JavaScript variable (note English, German, and Persian are already set variables). An example for a website with English and French is shown below.
+
+```javascript
+let french = "Français";
+
+export let lang = new Dictionary();
+lang.setText(english, english + ", " + french);
+```
+
+### Body (`slot="body"`)
+
+### Contact (`slot="contact"`)
+
+## Division (`<div>`)
+
+## Links (`<MyLink>`)
+
+## Paragraph (`<p>`)
+
+## Other Tags
+
