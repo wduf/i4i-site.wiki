@@ -62,7 +62,13 @@ The styling of text blocks can be found in `src\routes\textBlock.svelte`. Genera
 
 # Adding Translations
 
+The JavaScript components used for text blocks can be easily translated to other languages by editing the dictionary components. To add a translation, simply use the following code in `Text.js`:
 
+```javascript
+body.setText(german, "German translation of text");
+```
+
+Currently, there is support for English, German, and Persian (with text defaulting to English if no translations are available). For adding a new language to the website, see [[Translations]].
 
 # Use of HTML Tags
 

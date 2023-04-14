@@ -2,4 +2,5 @@ The following Wiki explains how to edit the content on the Immigration4Iran site
 
 # Pages
 - [[Theme]]
-- [[]]
+- [[Page Content]]
+- [[Translations]]
