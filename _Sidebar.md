@@ -1,3 +1,5 @@
-Theme
+Sidebar
 
-Test
+- [[Theme]]
+
+= [Test](google.com)
