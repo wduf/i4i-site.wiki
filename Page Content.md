@@ -162,7 +162,24 @@ Division tags are used to seperate sections on a webpage, and can contain multip
 	text= {component.[component_name].getText()} />
 ```
 
+`link` is the URL which the link will redirect to.
+
+`text` is what will be displayed.
+
 ## Mail Links (`<MailLink>`)
+
+`<MailLink>` is used predominately for contacts, and will generate a mailto link for an inputted email. To use simply pass the email as an argument for Mail Link:
+
+```html
+<MailLink 
+    slot="contact" 
+    ngoContact= {ngo.getContact()} 
+    ngoDisplay= {ngo.getContactDisplay()} />
+```
+
+`ngoContact` is the full email address (note that for NGOs, we generated email templates in many of the mail links to help drafting emails. This can be done in all in the mailto URL).
+
+`ngoDisplay` is what will be displayed.
 
 ## Other Tags
 
