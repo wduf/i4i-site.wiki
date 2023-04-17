@@ -118,14 +118,26 @@ And add the supported languages to `Text.js`. It might be helpful to save a lang
 let french = "Français";
 
 export let lang = new Dictionary();
-lang.setText(english, english + ", " + french);
+lang.setText(english, `${english}, ${french}`);
 ```
 
 ### Body (`slot="body"`)
 
+All Text Blocks must contain a body. To include links, or multiple paragraph tags in the body, designate the `body` slot in a [`div`](#division-div) tag. Note that a body can be a clickable link by using the `<MyLink>` tag.
+
+Example Body:
+
+```html
+<p slot="body"> {component.[component name].getText()} </p>
+```
+
 ### Contact (`slot="contact"`)
 
+The `contact` slot can be used to include a link to an email used by an organization or website. To use the `contact` slot, follow the example
+
 ## Division (`<div>`)
+
+
 
 ## Links (`<MyLink>`)
 
