@@ -133,15 +133,37 @@ Example Body:
 
 ### Contact (`slot="contact"`)
 
-The `contact` slot can be used to include a link to an email used by an organization or website. To use the `contact` slot, follow the example
+The `contact` slot can be used to include a [Mail Link](#mail-links-maillink) to an email used by an organization or website. To use the `contact` slot, follow the example below:
+
+```html
+<p slot="contact"> {component.contact.getText()} {component.[component name].getText()} </p>
+```
+
+Note that a `contact` component must exist in `Text.js`:
+
+```javascript
+export let contact = new Dictionary();
+contact.setText(english, "Contact:");
+contact.setText(german, "Kontact:");
+contact.setText(persian, "مخاطب:");
+```
 
 ## Division (`<div>`)
 
-
+Division tags are used to seperate sections on a webpage, and can contain multiple `<p>` or `<MyLink>` tags. When using a `<div>` tag for the body of a Text Block, set the slot to `body` and put the paragraph tags within `<div>`.
 
 ## Links (`<MyLink>`)
 
-## Paragraph (`<p>`)
+`<MyLink>` can be used to easily create links to other webpages. By default, links open in a new tab (to customize the link in any way, we recommend using `<a>` instead). Here is an example use of `<MyLink>`:
+
+```html
+<MyLink
+	link= "https://www.example.com"
+	text= {component.[component_name].getText()} />
+```
+
+## Mail Links (`<MailLink>`)
 
 ## Other Tags
 
+Other HTML tags (`<ul>`, `<button>`, etc.) can be used for formatting and other features. Information about these tags can be found online (such as [w3schools.com](https://www.w3schools.com/html/)).
