@@ -6,7 +6,7 @@
 
 2. Set up the new page header and page wrapper. This will allow the header to be displayed on the new page.
 
-```javascript
+```html
 <main>
     <PageWrapper>
         <Header/>
