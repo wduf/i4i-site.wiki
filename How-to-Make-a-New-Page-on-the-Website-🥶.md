@@ -30,7 +30,7 @@
 </style>
 ```
 
-4. Add required imports below the <style> tag. Follow this example of <script> tag imports. 
+4. Add required imports below the <style> tag. Each of these imports are required for the web page to function.
 
 ```javascript
 <script>
@@ -40,6 +40,5 @@
 	import * as component from "./mainPage.js";
 	import {Dictionary} from "./dictionary.js";
 	import PageWrapper from "./pageWrapper.svelte";
-	import Icon from "@iconify/svelte";
 </script>
 ```
