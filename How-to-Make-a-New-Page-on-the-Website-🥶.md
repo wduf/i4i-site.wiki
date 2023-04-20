@@ -16,4 +16,31 @@
 </main>
 ```
 
-3. 
+3. Add css styling below the <main> tag
+
+```css
+<style>
+	*
+	{
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+	}
+
+	-- More css styling format
+</style>
+```
+
+4. Add required imports below the <style> tag
+
+```javascript
+<script>
+	import { base } from "$app/paths";
+        import Header from "./header.svelte";
+	import TextBlock from "./textBlock.svelte";
+	import * as component from "./mainPage.js";
+	import {Dictionary} from "./dictionary.js";
+	import PageWrapper from "./pageWrapper.svelte";
+	import Icon from "@iconify/svelte";
+</script>
+```
