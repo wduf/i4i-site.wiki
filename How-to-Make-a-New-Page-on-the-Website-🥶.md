@@ -4,8 +4,7 @@
 
 1. First create a new folder with the name of the page.
 
-2. Set up the new page header and page wrapper. This will allow the header to be displayed on the new page.
-
+2. Set up the new page header and page wrapper. This will allow the header to be displayed on the new page. Follow this format for how the <html> tag should be set up.
 ```html
 <main>
     <PageWrapper>
@@ -16,7 +15,7 @@
 </main>
 ```
 
-3. Add css styling below the <main> tag
+3. Add css styling below the <main> tag. Follow this format for the <style> tag on the web page.
 
 ```css
 <style>
@@ -31,7 +30,7 @@
 </style>
 ```
 
-4. Add required imports below the <style> tag
+4. Add required imports below the <style> tag. Follow this example of <script> tag imports. 
 
 ```javascript
 <script>
