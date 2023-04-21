@@ -46,4 +46,10 @@ You should see a new set of files with one being a `.nojekyll` file.
 
 7. Paste the files from the main build folder into the root folder.
 
-WIP
+8. In console, type `git add *`, then `git commit m- "[your message here briefly describing what you changed]"`, then `git push origin`.
+
+You should see a message like this:
+
+![image](https://user-images.githubusercontent.com/99445180/233738867-f6312a62-1ddb-4a83-928e-21ba68552b90.png)
+
+If you get an error, try typing `git pull origin` in console and trying again.
