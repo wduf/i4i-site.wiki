@@ -23,6 +23,10 @@ This code creates a new dictionary for every part of the TextBlock that will hav
 
 The Dictionary Class
 
+The custom class, Dictionary, is used to store the different translations of a given component. It stores the translations in a Map object, which maps the enum language value to its associated translation. It keeps track of which language is currently being displayed via a static variable. This ensures that the current language is held constant across all instances of the Dictionaries. The current language is held in local storage, to maintain state between refreshes. If the language is switched, the local storage variable is updated and the page is refreshed to display the update. 
+
+There is a default language variable for each dictionary instance. It can either be set manually, or it will automatically set to the first language a dictionary received a translation for. This means if someone is trying to display the page in Persian, but the website is only half translated to Persian, the website will display all the components that have Persian translations in Persian, and any that do not in English which is the current default language. 
+
 Adding a translation
 
 To add a language for translation, the enum in the Dictionary class must be updated with the new language. Here is the current defined enum:
@@ -52,4 +56,6 @@ This will automatically add the new language to the display, including the langu
 ```js
 jog_title.setText(arabic, "شباب بلا حدود");
 ```
-This would need to be done for each component in the whole website that contains text. This is quite labor intensive, and not ideal. Something that can be done to make this easier is automate the Dictionary creation by using a Google sheet or excel file to store the text. A Google sheet is currently used to send to translators, so that they do not need to look at the code for doing the translations. This google sheet can be used to automate the dictionary creation process and have live updates based on new translations. This has not yet been implemented but will make the code space much cleaner. Will require a decent amount of refactoring. 
+This would need to be done for each component in the whole website that contains text. This is quite labor intensive, and not ideal.
+
+ Something that can be done to make this easier is to automate the Dictionary creation by using a Google sheet or excel file to store the text. A Google sheet is currently used to send to translators, so that they do not need to look at the code for doing the translations. This google sheet can be used to automate the dictionary creation process and have live updates based on new translations. This has not yet been implemented but will make the code space much cleaner. Will require a decent amount of refactoring. 
