@@ -21,7 +21,7 @@ The majority of the content on Immigration4Iran is contained in Text Blocks, whi
 	</TextBlock>
     ```
     
-    See [TextBlock](#textblock-text-block) for availble sections to add, and [HTML Tags](#use-of-html-tags) to include links, lists, etc.
+    See [TextBlock](#textblock-text-block) for available sections to add, and [HTML Tags](#use-of-html-tags) to include links, lists, etc.
     
     Wherever you create the copy is where it will appear on the page.
 
@@ -51,6 +51,24 @@ The majority of the content on Immigration4Iran is contained in Text Blocks, whi
     ```
 
     See [Links](#mylink-links) for more information about how to create a link.
+
+6. **NGO TextBlock Exception**
+
+An exception to adding a normal TextBlock component is adding an NGO to the NGO page. This is due to the searchability of the components, which requires the NGO TextBlocks to be generated using a for-loop, rather than manual creation. Adding the text and translations is the same as normal, what differs is its addition to the +page.svelte file for the NGO page. Instead of having individual html TextBloxk components, there is this function:
+```js
+function loadNGOArray() {
+		ngoArray = [
+			new Ngo("https://www.welcome-united.org", component.wu_title.getText(), component.available_langs.getText(), component.wu_lang.getText(), component.wu_body.getText(), component.wu_contact.getText(), component.wu_contact.getText()),
+			new Ngo("http://jogspace.net", component.jog_title.getText(), component.available_langs.getText(), component.jog_lang.getText(), component.jog_body.getText(), component.jog_contact.getText(), component.jog_contact.getText()),
+			new Ngo("http://thecaravan.org", component.kar_title.getText(), component.available_langs.getText(), component.kar_lang.getText(), component.kar_body.getText(), component.kar_contact.getText(), component.kar_contact.getText())
+		];
+	}
+```
+In this example, it holds 3 NGO's information. To add a new NGO you can follow the examples from above, or more generically:
+```js
+new Ngo([NGO website link], [component.[NGO name]_title.getText(), component.[NGO name]_langs.getText(), component.[NGO name]_lang.getText(), component.[NGO name]_body.getText(), component.[NGO name]_contact.getText(), component.[NGO name]_contact.getText()),
+```
+Adding this to the loadNGOArray function will add the NGO to the list included in the foor-loop. This will generate the TextBlock for the NGO, and automatically add it to the searching ability on the NGO page.
 
 ## Editing an existing Text Block
 
