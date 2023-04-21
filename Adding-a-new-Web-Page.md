@@ -1,4 +1,3 @@
-# Adding a new Web Page
 
 *NOTE: All content in square brackets are to be substituted for actual values*
 
