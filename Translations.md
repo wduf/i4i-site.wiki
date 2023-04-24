@@ -44,4 +44,4 @@ This will automatically add the new language to the display, including the langu
 
 Translating each is quite labor intensive, and not ideal.
 
-A Google Sheet or Excel file can potentially automate the process, and currently the translators are using Google sheets to translate the website's content. 
+A Google Sheet or Excel file can potentially automate the process, and currently the translators are using Google Sheets to translate the website's content. 
