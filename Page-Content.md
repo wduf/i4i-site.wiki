@@ -68,7 +68,7 @@ To add a new NGO you can add this template in `ngoArray`:
 new Ngo(
     [NGO website link], 
     component.[NGO name]_title.getText(),
-    component.[NGO name]_langs.getText(),
+    component.available_langs.getText(),
     component.[NGO name]_lang.getText(),
     component.[NGO name]_body.getText(), 
     component.[NGO name]_contact.getText(), 
