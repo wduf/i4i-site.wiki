@@ -2,7 +2,7 @@ The following Wiki explains how to edit the content on the Immigration4Iran site
 
 # Getting Started
 
-Immigration4Iran uses Svelte, an HTML framework. To edit Immigration4Iran, you must follow the steps below to work on a Svelte project. Once you can deploy a test version of the website, visit the following [Pages](#pages) to edit the content of the website.
+Immigration4Iran uses Svelte, an HTML framework. To edit Immigration4Iran, you must follow the steps below to work on a Svelte project. Once you can deploy a test version of the website, view the following [Pages](#pages) to edit the content of the website.
 
 # create-svelte
 
