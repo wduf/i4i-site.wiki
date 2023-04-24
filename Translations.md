@@ -2,7 +2,7 @@
 
 All of the text for the website is contained in JavaScript files. This is where the dictionary objects are created that hold all the translations of a given text component. Dictionary objects must be made per each block of text on a page. For example, if trying to add a new NGO that fits into the TextBlock component, a dictionary must be added for each field of the TextBlock. A dictionary is only needed for sections of text that will have multiple languages available.
 
-An example of using translations can be found on [Page Content](wiki/Page-Content#adding-translations).
+An example of using translations can be found on [Page Content](Page-Content#adding-translations).
 
 
 ## Default language
@@ -38,7 +38,7 @@ const Languages = {
 };
 ```
 
-This will automatically add the new language to the display, including the language switching button in the header, and the language switching functionality for any page containing translations. Finally translations need to be added for the text within TextBlocks. A guide to do this can be found [here](wiki/Page-Content#adding-translations).
+This will automatically add the new language to the display, including the language switching button in the header, and the language switching functionality for any page containing translations. Finally translations need to be added for the text within TextBlocks. A guide to do this can be found [here](Page-Content#adding-translations).
 
 ## Recommendation
 

@@ -1,5 +1,3 @@
-# Updating the Live Version of the Website
-
 This website is currently being hosted on Github Pages. To update the live version of the site, you must upload the new build to the `gh-pages` branch.
 
 ## How to Create a Local Build of your Website
