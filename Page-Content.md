@@ -81,7 +81,15 @@ An example can be found below:
 ```js
 function loadNGOArray() {
         ngoArray = [
-            new Ngo("https://www.welcome-united.org", component.wu_title.getText(), component.available_langs.getText(), component.wu_lang.getText(), component.wu_body.getText(), component.wu_contact.getText(), component.wu_contact.getText()),
+            new Ngo(
+                "https://www.welcome-united.org", 
+                component.wu_title.getText(),
+                component.available_langs.getText(), 
+                component.wu_lang.getText(), 
+                component.wu_body.getText(), 
+                component.wu_contact.getText(), 
+                component.wu_contact.getText()
+                ),
             ];
     }
 
