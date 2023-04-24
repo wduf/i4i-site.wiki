@@ -52,29 +52,42 @@ The majority of the content on Immigration4Iran is contained in Text Blocks, whi
 
     See [Links](#mylink-links) for more information about how to create a link.
 
-6. **NGO TextBlock Exception**
-
-An exception to adding a normal TextBlock component is adding an NGO to the NGO page. This is due to the searchability of the components, which requires the NGO TextBlocks to be generated using a for-loop, rather than manual creation. Adding the text and translations is the same as normal, what differs is its addition to the +page.svelte file for the NGO page. Instead of having individual html TextBloxk components, there is this function:
-```js
-function loadNGOArray() {
-		ngoArray = [
-			new Ngo("https://www.welcome-united.org", component.wu_title.getText(), component.available_langs.getText(), component.wu_lang.getText(), component.wu_body.getText(), component.wu_contact.getText(), component.wu_contact.getText()),
-			new Ngo("http://jogspace.net", component.jog_title.getText(), component.available_langs.getText(), component.jog_lang.getText(), component.jog_body.getText(), component.jog_contact.getText(), component.jog_contact.getText()),
-			new Ngo("http://thecaravan.org", component.kar_title.getText(), component.available_langs.getText(), component.kar_lang.getText(), component.kar_body.getText(), component.kar_contact.getText(), component.kar_contact.getText())
-		];
-	}
-```
-In this example, it holds 3 NGO's information. To add a new NGO you can follow the examples from above, or more generically:
-```js
-new Ngo([NGO website link], [component.[NGO name]_title.getText(), component.[NGO name]_langs.getText(), component.[NGO name]_lang.getText(), component.[NGO name]_body.getText(), component.[NGO name]_contact.getText(), component.[NGO name]_contact.getText()),
-```
-Adding this to the loadNGOArray function will add the NGO to the list included in the foor-loop. This will generate the TextBlock for the NGO, and automatically add it to the searching ability on the NGO page.
-
 ## Editing an existing Text Block
 
 3. To edit an existing Text Block, all you need to do is edit the respective JavaScript component in `Text.js`. For example to edit the body of Handbook Germany on the Social Services page, edit `handbook_body`.
     
     For adding translations, see [Adding Translations](#adding-translations).
+
+## Adding an NGO
+
+When adding an NGO to the NGO page, you must also create an NGO object. Adding the text and translations is the same as above, but what differs is its addition to the `+page.svelte` file. 
+
+To add a new NGO you can add this template in `ngoArray`:
+
+```js
+new Ngo(
+    [NGO website link], 
+    component.[NGO name]_title.getText(),
+    component.[NGO name]_langs.getText(),
+    component.[NGO name]_lang.getText(),
+    component.[NGO name]_body.getText(), 
+    component.[NGO name]_contact.getText(), 
+    component.[NGO name]_contact.getText()
+    )
+```
+
+An example can be found below:
+
+```js
+function loadNGOArray() {
+        ngoArray = [
+            new Ngo("https://www.welcome-united.org", component.wu_title.getText(), component.available_langs.getText(), component.wu_lang.getText(), component.wu_body.getText(), component.wu_contact.getText(), component.wu_contact.getText()),
+            ];
+    }
+
+```
+
+Once an NGO is added to `ngoArray`, it will appear on the NGO page.
 
 # Formatting Text Blocks
 
